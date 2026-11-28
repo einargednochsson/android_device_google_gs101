@@ -353,6 +353,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     GoogleParts
 
+# PixelParts
+include packages/apps/PixelParts/device.mk
+
 # Properties
 TARGET_PRODUCT_PROP += device/google/gs101/product.prop
 TARGET_SYSTEM_EXT_PROP += device/google/gs101/system_ext.prop
