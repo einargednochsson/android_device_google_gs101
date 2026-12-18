@@ -164,6 +164,22 @@ ro.vendor.sys.modem.logging.loc=/data/vendor/slog
 telephony.active_modems.max_count=2
 vendor.rild.libpath=libsitril.so
 
+# IMS - VoLTE / VoWiFi overrides
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+
+# IMS provisioning override
+persist.dbg.ims_volte_enable=1
+
+# 5G NR - Experimental
+persist.vendor.radio.nr_enabled=1
+persist.vendor.radio.nr_mode=3
+persist.vendor.radio.enable_nr=1
+persist.vendor.radio.enable_5g=1
+persist.vendor.radio.nr_sa_enabled=1
+persist.vendor.radio.nr_nsa_enabled=1
+
 # Thermal
 persist.vendor.enable.thermal.genl=true
 
